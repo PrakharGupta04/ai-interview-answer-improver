@@ -1,0 +1,11 @@
+transformers==4.38.2
+datasets==2.18.0
+accelerate==0.27.2
+torch>=2.0.0
+sentencepiece
+protobuf
+streamlit>=1.30.0
+pyngrok
+numpy
+pandas
+altair>=5.0

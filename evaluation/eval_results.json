@@ -1,0 +1,148 @@
+{
+  "results": [
+    {
+      "domain": "DSA",
+      "question": "What is a binary search algorithm?",
+      "prompt": "Improve this interview answer.\nQuestion: What is a binary search algorithm?\nWeak Answer: It searches a sorted array by checking the middle element repeatedly.",
+      "prompt_base": "You are a senior engineer helping a candidate practice technical interviews.\nWrite a clear, accurate, multi-sentence improved answer. Include definitions and time/space complexity when relevant. Do not repeat the question alone, do not output only a title, and do not reply with a single word.\n\nInterview question: What is a binary search algorithm?\nCandidate's draft (may be incomplete): It searches a sorted array by checking the middle element repeatedly.\n\nImproved answer:",
+      "base_output": "[Base model skipped \u2014 low-memory mode. Uncheck 'Skip base model' in the Streamlit UI if you have enough RAM, or run: python evaluation/evaluate.py]",
+      "finetuned_output": "A binary search algorithm searches a sorted array by checking the middle element repeatedly (repeating = ) to find the sorted result. Benefits: faster reads, lower latency, and less memory overhead. It can be applied to multi-core algorithms (SQL, LSQL) or to deep learning algorithms (AnswerQueue).",
+      "base_metrics": {
+        "bleu": 0.0,
+        "rouge_l": 0.0,
+        "word_overlap": 0.0,
+        "keyword_cov": 0.0,
+        "word_count": 0,
+        "has_structure": false
+      },
+      "ft_metrics": {
+        "bleu": 0.0036,
+        "rouge_l": 0.2727,
+        "word_overlap": 0.3611,
+        "keyword_cov": 0.2,
+        "word_count": 46,
+        "has_structure": true
+      }
+    },
+    {
+      "domain": "DBMS",
+      "question": "What is database indexing?",
+      "prompt": "Improve this interview answer.\nQuestion: What is database indexing?\nWeak Answer: An index makes database queries faster.",
+      "prompt_base": "You are a senior engineer helping a candidate practice technical interviews.\nWrite a clear, accurate, multi-sentence improved answer. Include definitions and time/space complexity when relevant. Do not repeat the question alone, do not output only a title, and do not reply with a single word.\n\nInterview question: What is database indexing?\nCandidate's draft (may be incomplete): An index makes database queries faster.\n\nImproved answer:",
+      "base_output": "[Base model skipped \u2014 low-memory mode. Uncheck 'Skip base model' in the Streamlit UI if you have enough RAM, or run: python evaluation/evaluate.py]",
+      "finetuned_output": "A database index is a physical table that stores all rows in a single table, eliminating the need for a full table. Benefits: faster reads, lower latency, and faster query execution. Indexes can be stacked on top of each other, making them ideal for complex data warehouses or database-wide queries. Use indexes in relational databases (e.g., DB2 or DB3 for SQL) to store rows more quickly.",
+      "base_metrics": {
+        "bleu": 0.0,
+        "rouge_l": 0.0,
+        "word_overlap": 0.0,
+        "keyword_cov": 0.0,
+        "word_count": 0,
+        "has_structure": false
+      },
+      "ft_metrics": {
+        "bleu": 0.0,
+        "rouge_l": 0.1207,
+        "word_overlap": 0.2174,
+        "keyword_cov": 0.0,
+        "word_count": 66,
+        "has_structure": true
+      }
+    },
+    {
+      "domain": "OS",
+      "question": "What is a mutex?",
+      "prompt": "Improve this interview answer.\nQuestion: What is a mutex?\nWeak Answer: A mutex is a lock used to protect shared data.",
+      "prompt_base": "You are a senior engineer helping a candidate practice technical interviews.\nWrite a clear, accurate, multi-sentence improved answer. Include definitions and time/space complexity when relevant. Do not repeat the question alone, do not output only a title, and do not reply with a single word.\n\nInterview question: What is a mutex?\nCandidate's draft (may be incomplete): A mutex is a lock used to protect shared data.\n\nImproved answer:",
+      "base_output": "[Base model skipped \u2014 low-memory mode. Uncheck 'Skip base model' in the Streamlit UI if you have enough RAM, or run: python evaluation/evaluate.py]",
+      "finetuned_output": "A mutex (mutual key lock) is a lock used to prevent shared data from being accessed by another user. Benefits: prevents arbitrary access to shared data, and prevents attackers from executing malicious code. Unlike a key lock, it can be locked at any point in time without affecting the user's session. Use for password-protected data sharing.",
+      "base_metrics": {
+        "bleu": 0.0,
+        "rouge_l": 0.0,
+        "word_overlap": 0.0,
+        "keyword_cov": 0.0,
+        "word_count": 0,
+        "has_structure": false
+      },
+      "ft_metrics": {
+        "bleu": 0.0027,
+        "rouge_l": 0.2264,
+        "word_overlap": 0.4103,
+        "keyword_cov": 0.2,
+        "word_count": 56,
+        "has_structure": true
+      }
+    },
+    {
+      "domain": "CN",
+      "question": "What is the purpose of a subnet mask?",
+      "prompt": "Improve this interview answer.\nQuestion: What is the purpose of a subnet mask?\nWeak Answer: A subnet mask divides an IP address into network and host parts.",
+      "prompt_base": "You are a senior engineer helping a candidate practice technical interviews.\nWrite a clear, accurate, multi-sentence improved answer. Include definitions and time/space complexity when relevant. Do not repeat the question alone, do not output only a title, and do not reply with a single word.\n\nInterview question: What is the purpose of a subnet mask?\nCandidate's draft (may be incomplete): A subnet mask divides an IP address into network and host parts.\n\nImproved answer:",
+      "base_output": "[Base model skipped \u2014 low-memory mode. Uncheck 'Skip base model' in the Streamlit UI if you have enough RAM, or run: python evaluation/evaluate.py]",
+      "finetuned_output": "A subnet mask divides an IP address into a network address space and a host address space. The host address is assigned to the subnet, enabling a single IP address for each host. Benefits: reduces network latency, improves security, and prevents spoofing. Use a subnet map to map subnets to addresses, hosts, and networks.",
+      "base_metrics": {
+        "bleu": 0.0,
+        "rouge_l": 0.0,
+        "word_overlap": 0.0,
+        "keyword_cov": 0.0,
+        "word_count": 0,
+        "has_structure": false
+      },
+      "ft_metrics": {
+        "bleu": 0.0034,
+        "rouge_l": 0.2292,
+        "word_overlap": 0.3529,
+        "keyword_cov": 0.8,
+        "word_count": 54,
+        "has_structure": true
+      }
+    },
+    {
+      "domain": "ML",
+      "question": "What is regularization in machine learning?",
+      "prompt": "Improve this interview answer.\nQuestion: What is regularization in machine learning?\nWeak Answer: Regularization prevents overfitting by adding a penalty to the loss.",
+      "prompt_base": "You are a senior engineer helping a candidate practice technical interviews.\nWrite a clear, accurate, multi-sentence improved answer. Include definitions and time/space complexity when relevant. Do not repeat the question alone, do not output only a title, and do not reply with a single word.\n\nInterview question: What is regularization in machine learning?\nCandidate's draft (may be incomplete): Regularization prevents overfitting by adding a penalty to the loss.\n\nImproved answer:",
+      "base_output": "[Base model skipped \u2014 low-memory mode. Uncheck 'Skip base model' in the Streamlit UI if you have enough RAM, or run: python evaluation/evaluate.py]",
+      "finetuned_output": "Regularization reduces loss by adding a penalty to the loss, preventing overfitting and improving accuracy. It is a key principle in machine learning: if a loss exceeds the expected value, the model automatically adjusts it. In deep learning, regularization improves accuracy by reducing false positives and minimizing false negatives.",
+      "base_metrics": {
+        "bleu": 0.0,
+        "rouge_l": 0.0,
+        "word_overlap": 0.0,
+        "keyword_cov": 0.0,
+        "word_count": 0,
+        "has_structure": false
+      },
+      "ft_metrics": {
+        "bleu": 0.0001,
+        "rouge_l": 0.1277,
+        "word_overlap": 0.1667,
+        "keyword_cov": 0.4,
+        "word_count": 49,
+        "has_structure": true
+      }
+    }
+  ],
+  "aggregated_base": {
+    "bleu": 0.0,
+    "rouge_l": 0.0,
+    "word_overlap": 0.0,
+    "keyword_cov": 0.0,
+    "word_count": 0.0
+  },
+  "aggregated_ft": {
+    "bleu": 0.002,
+    "rouge_l": 0.1953,
+    "word_overlap": 0.3017,
+    "keyword_cov": 0.32,
+    "word_count": 54.2
+  },
+  "meta": {
+    "skip_base": true,
+    "eval_preset": "balanced",
+    "dtype": "torch.float16",
+    "ft_num_beams": 4,
+    "ft_max_new_tokens": 256,
+    "base_max_new_tokens": 192,
+    "cpu_threads": 4,
+    "note": "Preset 'balanced': see eval_preset. Use 'match' for same decode as Improver (slow). 'fast' is quickest; 'balanced' is default."
+  }
+}

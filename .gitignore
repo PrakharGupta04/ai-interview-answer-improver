@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+.ipynb_checkpoints/
+
+# model files (VERY IMPORTANT)
+training/fine_tuned_model/

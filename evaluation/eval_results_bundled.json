@@ -1,0 +1,143 @@
+{
+  "results": [
+    {
+      "domain": "DSA",
+      "question": "What is a binary search algorithm?",
+      "prompt": "Improve this interview answer.\nQuestion: What is a binary search algorithm?\nWeak Answer: It searches a sorted array by checking the middle element repeatedly.",
+      "prompt_base": "You are a senior engineer helping a candidate practice technical interviews.\nWrite a clear, accurate, multi-sentence improved answer. Include definitions and time/space complexity when relevant. Do not repeat the question alone, do not output only a title, and do not reply with a single word.\n\nInterview question: What is a binary search algorithm?\nCandidate's draft (may be incomplete): It searches a sorted array by checking the middle element repeatedly.\n\nImproved answer:",
+      "base_output": "Binary search algorithm. (Bytes). (Bytes). a binary search algorithm. (Bytes). (Bytes).",
+      "finetuned_output": "A binary search algorithm searches a sorted array by checking the middle element multiple times before executing it. Benefits: reduces memory overhead, improves readability, and reduces recurrence. It can be applied to multi-core algorithms (SQL, LSQL) or to deep learning algorithms (NLP, MRL). It is the most efficient algorithm for deep learning.",
+      "base_metrics": {
+        "bleu": 0.0,
+        "rouge_l": 0.1132,
+        "word_overlap": 0.0833,
+        "keyword_cov": 0.0,
+        "word_count": 11,
+        "has_structure": false
+      },
+      "ft_metrics": {
+        "bleu": 0.0033,
+        "rouge_l": 0.2553,
+        "word_overlap": 0.3611,
+        "keyword_cov": 0.2,
+        "word_count": 52,
+        "has_structure": true
+      }
+    },
+    {
+      "domain": "DBMS",
+      "question": "What is database indexing?",
+      "prompt": "Improve this interview answer.\nQuestion: What is database indexing?\nWeak Answer: An index makes database queries faster.",
+      "prompt_base": "You are a senior engineer helping a candidate practice technical interviews.\nWrite a clear, accurate, multi-sentence improved answer. Include definitions and time/space complexity when relevant. Do not repeat the question alone, do not output only a title, and do not reply with a single word.\n\nInterview question: What is database indexing?\nCandidate's draft (may be incomplete): An index makes database queries faster.\n\nImproved answer:",
+      "base_output": "SQL Database Indexing (DBA) is the process of describing a database in a single table. The table is written in a logical fashion, with rows and columns in a table. The table is organized in a table. The tables are indexed. The table is indexed.",
+      "finetuned_output": "An index is a table that stores all rows in a single table, eliminating the need for a full table. Benefits: faster reads, faster query execution, and lower latency. Indexes are common in database architectures (Microsoft SQL Server, Oracle Database), but they can be expensive and slow to implement. Use a database index to store rows on top of each other, or use a data warehouse to store columns.",
+      "base_metrics": {
+        "bleu": 0.0,
+        "rouge_l": 0.1474,
+        "word_overlap": 0.1522,
+        "keyword_cov": 0.0,
+        "word_count": 45,
+        "has_structure": false
+      },
+      "ft_metrics": {
+        "bleu": 0.0001,
+        "rouge_l": 0.1849,
+        "word_overlap": 0.2609,
+        "keyword_cov": 0.0,
+        "word_count": 69,
+        "has_structure": true
+      }
+    },
+    {
+      "domain": "OS",
+      "question": "What is a mutex?",
+      "prompt": "Improve this interview answer.\nQuestion: What is a mutex?\nWeak Answer: A mutex is a lock used to protect shared data.",
+      "prompt_base": "You are a senior engineer helping a candidate practice technical interviews.\nWrite a clear, accurate, multi-sentence improved answer. Include definitions and time/space complexity when relevant. Do not repeat the question alone, do not output only a title, and do not reply with a single word.\n\nInterview question: What is a mutex?\nCandidate's draft (may be incomplete): A mutex is a lock used to protect shared data.\n\nImproved answer:",
+      "base_output": "A mutex is a lock used to protect shared data. The candidate's draft (may be incomplete): A mutex is a lock used to protect shared data.",
+      "finetuned_output": "A mutex (mutual key lock) is a lock used to prevent shared data from being accessed by another user. Benefits: prevents arbitrary access to shared data, and prevents attackers from executing malicious code. Unlike a key lock, it can be changed at runtime without affecting the server's integrity. Use in JavaScript, SQLite, and XSS.",
+      "base_metrics": {
+        "bleu": 0.0015,
+        "rouge_l": 0.2105,
+        "word_overlap": 0.2051,
+        "keyword_cov": 0.2,
+        "word_count": 26,
+        "has_structure": true
+      },
+      "ft_metrics": {
+        "bleu": 0.0027,
+        "rouge_l": 0.2115,
+        "word_overlap": 0.3333,
+        "keyword_cov": 0.2,
+        "word_count": 54,
+        "has_structure": true
+      }
+    },
+    {
+      "domain": "CN",
+      "question": "What is the purpose of a subnet mask?",
+      "prompt": "Improve this interview answer.\nQuestion: What is the purpose of a subnet mask?\nWeak Answer: A subnet mask divides an IP address into network and host parts.",
+      "prompt_base": "You are a senior engineer helping a candidate practice technical interviews.\nWrite a clear, accurate, multi-sentence improved answer. Include definitions and time/space complexity when relevant. Do not repeat the question alone, do not output only a title, and do not reply with a single word.\n\nInterview question: What is the purpose of a subnet mask?\nCandidate's draft (may be incomplete): A subnet mask divides an IP address into network and host parts.\n\nImproved answer:",
+      "base_output": "A subnet mask is used to divide an IP address into a host and an IP address. The purpose of a subnet mask is to divide an IP address into a network and host part.",
+      "finetuned_output": "A subnet mask divides an IP address into a network address space and a host address space. Each host is assigned a subnet key, enabling a single IP address to be assigned to each host. Benefits: reduces network latency, improves security, and prevents spoofing. Use for IPv4/IPv6 routing, IPv7 routing, and IPv6 tunneling.",
+      "base_metrics": {
+        "bleu": 0.0038,
+        "rouge_l": 0.2857,
+        "word_overlap": 0.3235,
+        "keyword_cov": 0.8,
+        "word_count": 35,
+        "has_structure": false
+      },
+      "ft_metrics": {
+        "bleu": 0.0033,
+        "rouge_l": 0.2316,
+        "word_overlap": 0.3235,
+        "keyword_cov": 0.8,
+        "word_count": 53,
+        "has_structure": true
+      }
+    },
+    {
+      "domain": "ML",
+      "question": "What is regularization in machine learning?",
+      "prompt": "Improve this interview answer.\nQuestion: What is regularization in machine learning?\nWeak Answer: Regularization prevents overfitting by adding a penalty to the loss.",
+      "prompt_base": "You are a senior engineer helping a candidate practice technical interviews.\nWrite a clear, accurate, multi-sentence improved answer. Include definitions and time/space complexity when relevant. Do not repeat the question alone, do not output only a title, and do not reply with a single word.\n\nInterview question: What is regularization in machine learning?\nCandidate's draft (may be incomplete): Regularization prevents overfitting by adding a penalty to the loss.\n\nImproved answer:",
+      "base_output": "Regularization prevents overfitting by adding a penalty to the loss. It is used to measure the amount of time it takes a machine to learn the correct answer.",
+      "finetuned_output": "Regularization reduces loss by adding a penalty to the loss, preventing overfitting and improving accuracy. It is a key principle in machine learning: if a loss exceeds the expected value, the model automatically adjusts it. In deep learning, regularization improves accuracy by reducing the number of false positives per step.",
+      "base_metrics": {
+        "bleu": 0.0001,
+        "rouge_l": 0.137,
+        "word_overlap": 0.0952,
+        "keyword_cov": 0.4,
+        "word_count": 28,
+        "has_structure": false
+      },
+      "ft_metrics": {
+        "bleu": 0.0001,
+        "rouge_l": 0.1263,
+        "word_overlap": 0.1667,
+        "keyword_cov": 0.4,
+        "word_count": 50,
+        "has_structure": true
+      }
+    }
+  ],
+  "aggregated_base": {
+    "bleu": 0.0011,
+    "rouge_l": 0.1788,
+    "word_overlap": 0.1719,
+    "keyword_cov": 0.28,
+    "word_count": 29.0
+  },
+  "aggregated_ft": {
+    "bleu": 0.0019,
+    "rouge_l": 0.2019,
+    "word_overlap": 0.2891,
+    "keyword_cov": 0.32,
+    "word_count": 55.6
+  },
+  "meta": {
+    "bundled_snapshot": true,
+    "skip_base": false,
+    "note": "Static snapshot for UI when live evaluation fails (e.g. Windows error 1455). Run evaluate.py on a machine with more RAM to refresh."
+  }
+}
